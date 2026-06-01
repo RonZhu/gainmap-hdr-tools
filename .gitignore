@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+*.jpeg
+*.jpg
+*.heic
+*.heif
+*.avif
+*.jxl
+*.tiff
+*.tif
